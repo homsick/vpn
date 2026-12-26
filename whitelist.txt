@@ -2,8 +2,3 @@
 #profile-title: HomsickVPN 🐁
 #announce: base64:8J+QgSDQkdC10LvRi9C1INGB0L/QuNGB0LrQuCAtINGA0LDQsdC+0YLQsNGO0YIg0LrQvtCz0LTQsCDQuNC90YLQtdGA0L3QtdGCINCz0LvRg9GI0LDRgiAo0LIg0L7RgtC70LjRh9C40LUg0L7RgiDRh9GR0YDQvdGL0YUp
 #profile-web-page-url: https://github.com/homsick/vpn
-vless://1352bd08-2900-42f1-9908-5e798ef36aef@78.17.181.126:443?security=tls&sni=r0.kakaduet.online&type=xhttp&path=%2Fapi%2Fv1%2Fr0byn2%2F&mode=stream-up&fp=android#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-vless://1352bd08-2900-42f1-9908-5e798ef36aef@78.17.181.126:443?security=tls&sni=r0.kakaduet.online&type=xhttp&path=%2Fapi%2Fv1%2Fr0byn2%2F&mode=stream-up&fp=edge#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-vless://1352bd08-2900-42f1-9908-5e798ef36aef@78.17.181.126:443?security=tls&sni=r0.kakaduet.online&type=xhttp&path=%2Fapi%2Fv1%2Fr0byn2%2F&mode=stream-up&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-vless://1352bd08-2900-42f1-9908-5e798ef36aef@78.17.181.126:443?security=tls&sni=r0.kakaduet.online&type=xhttp&path=%2Fapi%2Fv1%2Fr0byn2%2F&mode=stream-up&fp=ios#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-vless://1352bd08-2900-42f1-9908-5e798ef36aef@78.17.181.126:443?security=tls&sni=r0.kakaduet.online&type=xhttp&path=%2Fapi%2Fv1%2Fr0byn2%2F&mode=stream-up&fp=qq#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
